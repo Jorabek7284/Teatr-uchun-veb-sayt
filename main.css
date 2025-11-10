@@ -1,0 +1,623 @@
+
+
+.ota{
+    width: 100%;
+height: 1045px;
+opacity: 1;
+background: url('Rectangle\ 3.png') center/cover no-repeat;
+position: relative;
+}
+@media (max-width: 768px) {
+  .ota {
+width: 100%;
+height: 745px;
+opacity: 1;
+background: url('Rectangle\ 3.png') center/cover no-repeat;
+}
+}
+    .navbar {
+      background: #33333329;
+      padding: 30px 0;
+    }
+
+    .navbar-nav .nav-link {
+color: #FFFFFF ;
+font-weight: 500;
+transition: 0.3s;
+letter-spacing: 0.5px;
+font-family: Open Sans Condensed;
+font-weight: 700;
+font-size: 18px;
+line-height: 100%;
+letter-spacing: 10%;
+text-transform: uppercase;
+    }
+    .nav-item{
+        padding-left: 20px;
+    }
+
+    .navbar-nav .nav-link:hover {
+      color: #c9a54d ;
+    }
+
+    .tel {
+      color: #fff;
+      font-weight: bold;
+      position: relative;
+      text-decoration: none;
+      display: inline-block;
+      font-weight: 700;
+      font-size: 18px;
+      line-height: 100%;
+      letter-spacing: 10%;
+      text-transform: uppercase;
+      position: absolute;
+      top: 0;
+      right: 0;
+      
+    }
+
+    .tel::after {
+      content: "";
+      position: absolute;
+      left: 0;
+      bottom: -4px;
+      width: 100%;
+      height: 2px;
+      background-color: #c9a54d;
+    }
+
+    .tel:active {
+      background: #000;
+      padding: 4px 8px;
+      border-radius: 5px;
+    }
+
+    .navbar-toggler {
+      background-color:#625454d9 ;
+      border: none;
+      padding: 6px 10px;
+      border-radius: 6px;
+    }
+
+    .navbar-toggler-icon {
+      filter: invert(1);
+    }
+
+    @media (max-width: 991px) {
+      .navbar-collapse {
+        background:#333333D9;
+        padding: 15px 0;
+      }
+
+      .navbar-nav .nav-link {
+        padding: 10px 0;
+        display: block;
+        text-align: center;
+      }
+
+      /* Telefon raqami yuqorida qolsin */
+      .phone {
+        position: absolute;
+        right: 15px;
+        top: 15px;
+        font-size: 16px;
+      }
+    }
+
+    .yon{
+        width: 1045px;
+        height: 100px;
+        border: 0;
+        background: linear-gradient(rgba(39, 38, 38, 0.448));
+        transform: rotate(90deg);
+        position: absolute;
+        left: -475px;
+        top: 381px;
+        position: relative;
+    }
+    .ich{
+        font-family: Open Sans Condensed;
+font-weight: 700;
+font-size: 18px;
+line-height: 100%;
+letter-spacing: 10%;
+text-transform: uppercase;
+color: white;
+
+    }
+    .h1{
+        width: 290px;
+        height: 20px;
+        /* border: 1px solid white; */
+        position: absolute;
+        transform: rotate(180deg);
+        left: 300px;
+        bottom: 35px;
+    }
+    
+    .yon > img {
+        transform: rotate(270deg);
+        position: absolute;
+        left: 666px;
+        bottom: 16px;
+    }
+    .png_link{
+        width: 150px;
+        height: 30px;
+        /* border: 1px solid white; */
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        position: absolute;
+        left: 780px;
+        bottom: 40px;
+    }
+    .ins{
+        transform: rotate(-90deg);
+    }
+    .ota2{
+        width: 100%;
+        height: 570px;
+        /* border: 1px solid white; */
+        display: flex;
+        align-items: center;
+    }
+    .bola1{
+        width: 540px;
+        height: 330px;
+        /* border: 1px solid white; */
+        margin-left: 160px;
+        margin-top: 130px;
+    }
+    .a1{
+        font-family: Open Sans Condensed;
+font-weight: 700;
+font-size: 64px;
+line-height: 100%;
+letter-spacing: 10%;
+text-transform: uppercase;
+color: white;
+
+    }
+    .a2{
+        font-family: Open Sans;
+font-weight: 400;
+font-size: 14px;
+line-height: 150%;
+letter-spacing: 0%;
+color: white;
+
+    }
+    .bt{
+        width: 160px;
+        height: 50px;
+        font-family: Open Sans Condensed;
+font-weight: 700;
+font-size: 18px;
+line-height: 100%;
+letter-spacing: 10%;
+text-align: center;
+vertical-align: middle;
+text-transform: uppercase;
+color: white;
+
+    }
+    .bola2{
+        width: 370px;
+        height: 570px;
+        border: 1px solid white;
+        margin-left: 180px;
+        padding: 0;
+        display: block;
+    }
+.q1{
+width: 520px;
+height: 296px;
+opacity: 1;
+margin-left: 150px;
+margin-top: 200px;
+}
+.q2{
+    width: 540px;
+height: 68px;
+opacity: 1;
+font-family: Open Sans Condensed;
+font-weight: 700;
+font-size: 56px;
+line-height: 100%;
+letter-spacing: 10%;
+text-transform: uppercase;
+color: #FFFFFF;
+}
+.q3{
+    width: 492px;
+height: 79px;
+opacity: 1;
+font-family: Open Sans;
+font-weight: 400;
+font-size: 14px;
+line-height: 150%;
+letter-spacing: 0%;
+color: #FFFFFF;
+padding-top: 20px;
+}
+.bt1{
+    width: 160px;
+height: 50px;
+opacity: 1;
+background-color: #D1A954;
+color: #fff;
+font-family: Open Sans Condensed;
+font-weight: 700;
+font-size: 18px;
+line-height: 100%;
+letter-spacing: 10%;
+text-align: center;
+vertical-align: middle;
+text-transform: uppercase;
+margin-top: 50px;
+
+}
+.slidr{
+    margin-top: 100px;
+}
+
+@media (max-width: 768px) {
+
+  .q1 {
+    width: 100%;
+    height: auto;
+    margin: 80px auto 0;
+    text-align: center;
+    padding: 0 20px;
+  }
+
+  .q2 {
+    width: 100%;
+    font-size: 36px;
+    line-height: 110%;
+    letter-spacing: 2px;
+  }
+
+  .q3 {
+    width: 100%;
+    font-size: 14px;
+    line-height: 150%;
+    padding-top: 15px;
+  }
+
+  .bt1 {
+    width: 140px;
+    height: 45px;
+    font-size: 16px;
+    margin-top: 70px;
+   
+  }
+
+  .slidr {
+    display: none;
+  }
+
+  .col-xl-7, .col-xl-5 {
+    width: 100%;
+    text-align: center;
+  }
+  .yon{
+    display: none;
+  }
+}
+
+.ota3{
+  width: 100%;
+  height: 3400px;
+  background-color:#333333 ;
+}
+.d1{
+  width: -16px;
+height: 65px;
+opacity: 1;
+font-family: Open Sans Condensed;
+font-weight: 300;
+font-size: 48px;
+line-height: 100%;
+letter-spacing: 10%;
+text-align: center;
+text-transform: uppercase;
+margin: auto;
+padding-top: 50px;
+color: #c9a54d;
+
+}
+.d2{
+  width: 445px;
+height: 23px;
+opacity: 1;
+font-family: Open Sans Condensed;
+font-weight: 700;
+font-size: 21px;
+line-height: 100%;
+letter-spacing: 10%;
+text-transform: uppercase;
+color: white;
+padding-top: 150px;
+
+}
+.d3{
+  width: 445px;
+height: 210px;
+opacity: 1;
+font-family: Open Sans;
+font-weight: 400;
+font-size: 14px;
+line-height: 150%;
+letter-spacing: 0%;
+color: #FFFFFF;
+padding-top: 40px;
+}
+.d4{
+  width: 355px;
+height: 23px;
+opacity: 1;
+font-family: Open Sans Condensed;
+font-weight: 700;
+font-size: 21px;
+line-height: 100%;
+letter-spacing: 10%;
+text-transform: uppercase;
+color: #FFFFFF;
+padding-left: 50px;
+padding-top: 150px;
+}
+.im1{
+  margin-left: -160px;
+  margin-top: 20px;
+}
+.p5{
+  width: 250px;
+height: 17px;
+opacity: 1;
+font-family: Open Sans Condensed;
+font-weight: 700;
+font-size: 16px;
+line-height: 100%;
+letter-spacing: 5%;
+color: #c9a54d;
+padding-left: 80px;
+padding-top: 20px;
+}
+.dt1{
+  width: 166px;
+height: 102px;
+opacity: 1;
+
+  margin-left: 40px;
+  margin-top: 30px;
+}
+.dt2{
+  width: 166px;
+height: 102px;
+opacity: 1;
+
+  margin-left: 40px;
+  margin-top: 30px;
+}
+.dt3{
+  width: 350px;
+height: 292px;
+opacity: 1;
+margin-top: 150px;
+}
+
+
+
+@media (max-width: 768px) {
+  .ota3 {
+    height: auto;
+    text-align: center;
+    padding-bottom: 50px;
+  }
+
+  .d1 {
+    font-size: 36px;
+    padding-top: 30px;
+    letter-spacing: 5%;
+  }
+
+  .d2 {
+    width: 100%;
+    padding-top: 40px;
+    font-size: 18px;
+    text-align: center;
+  }
+
+  .d3 {
+    width: 90%;
+    margin: 0 auto;
+    padding-top: 20px;
+    font-size: 13px;
+    line-height: 160%;
+  }
+
+  .d4 {
+    width: 100%;
+    padding-left: 0;
+    margin-top: 50px;
+    padding-top: 90px;
+    padding-bottom: 20px;
+    text-align: center;
+    font-size: 18px;
+  }
+
+  .dt1 {
+    width: 140px;
+    height: auto;
+    margin-left: -10px;
+    display: block;
+  }
+
+  .dt2 {
+    width: 140px;
+    height: auto;
+   margin-left: 195px;
+   margin-top: -120px;
+  }
+
+  .ota3 .col-xl-4,
+  .ota3 .col-sm-12 {
+    text-align: center;
+  }
+
+  .row {
+    flex-direction: column;
+    align-items: center;
+  }
+}
+@media (max-width: 1200px) {
+  .dt3{
+    display: none;
+  }
+}
+
+.naw{
+    color: #D1A954;
+    font-family: Open Sans Condensed;
+font-weight: 300;
+font-size: 48px;
+line-height: 100%;
+letter-spacing: 10%;
+text-align: center;
+text-transform: uppercase;
+}
+.naw2{
+    font-family: Open Sans Condensed;
+font-weight: 300;
+font-size: 48px;
+line-height: 100%;
+letter-spacing: 10%;
+text-align: center;
+text-transform: uppercase;
+color: white;
+}
+.ota4{
+    width: 100%;
+    height: 700px;
+    /* border: 1px solid white; */
+    margin-top: 250px;
+}
+.f1{
+  max-width: 100%;
+}
+.g-0{
+  margin-top: 100px;
+}
+@media (max-width:1200px) {
+  .ota4{
+    text-align: center;
+  }
+  .cr2{
+    display: none;
+  }
+  .cr3{
+    display: none;
+  }
+  .cr4{
+    display: none;
+  }
+}
+.reyting{
+  width: 1110px;
+  height: 550px;
+  /* border: 1px solid white; */
+  margin: auto;
+  margin-top: 100px;
+}
+@media (max-width: 1200px) {
+  .reyting{
+    width: 100%;
+    height: 550px;
+    margin-bottom: 100px;
+  }
+  .rating{
+    width: 578px;
+  }
+}
+@media (max-width: 578px) {
+  .rating{
+    width: 578px;
+  }
+}
+
+
+.ota5{
+
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 40px 80px;
+  margin-top: 70px;
+}
+
+@media (max-width: 768px) {
+  .ota5{
+    justify-content: center;
+    margin: 0 auto;
+    gap: 20px;
+  }
+  .logo{
+    width: 140px;
+    margin-top: 20px;
+  }
+  .o1{
+    display: none;
+  }
+}
+.gaz1{
+  font-family: Open Sans Condensed;
+font-weight: 300;
+font-size: 48px;
+line-height: 100%;
+letter-spacing: 10%;
+text-align: center;
+text-transform: uppercase;
+color: #c9a54d;
+margin-top: 30px;
+}
+
+.g1{
+  color: white;
+}
+
+.logo{
+  width: 200px;
+  height: auto;
+  opacity: 1;
+}
+
+
+.ota6{
+  width: 100%;
+  height: 500px;
+  border: 1px solid white;
+  margin-top: 200px;
+}
+.k1{
+  font-family: Open Sans Condensed;
+font-weight: 300;
+font-size: 48px;
+line-height: 100%;
+letter-spacing: 10%;
+text-align: center;
+text-transform: uppercase;
+color: white;
+
+}
+.j0{
+  font-family: Open Sans Condensed;
+font-weight: 700;
+font-size: 16px;
+line-height: 100%;
+letter-spacing: 5%;
+text-transform: uppercase;
+color: white;
+}
