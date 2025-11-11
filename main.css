@@ -310,7 +310,7 @@ margin-top: 50px;
 
 .ota3{
   width: 100%;
-  height: 3400px;
+  height: 3200px;
   background-color:#333333 ;
 }
 .d1{
@@ -452,14 +452,14 @@ margin-top: 150px;
   .dt1 {
     width: 140px;
     height: auto;
-    margin-left: -10px;
+    margin-left: 63px;
     display: block;
   }
 
   .dt2 {
     width: 140px;
     height: auto;
-   margin-left: 195px;
+   margin-left: 220px;
    margin-top: -120px;
   }
 
@@ -595,7 +595,7 @@ margin-top: 30px;
 }
 
 
-.ota6{
+/* .ota6{
   width: 100%;
   height: 500px;
   border: 1px solid white;
@@ -620,4 +620,204 @@ line-height: 100%;
 letter-spacing: 5%;
 text-transform: uppercase;
 color: white;
+}
+.colla{
+  width: 100%;
+  height: auto;
+  border: 1px solid white;
+} */
+
+
+.oxiriye {
+      padding: 72px 20px 36px;
+    }
+
+    .wrap {
+      max-width: var(--maxW);
+      margin: 0 auto;
+    }
+
+    .stat {
+     
+      margin-top: 100px;
+      margin-bottom: 42px;
+      font-family: Open Sans Condensed;
+font-weight: 300;
+font-size: 48px;
+line-height: 100%;
+letter-spacing: 10%;
+text-align: center;
+text-transform: uppercase;
+
+    }
+    .stat h1 {
+      margin: 0;
+      font-family: "Oswald", sans-serif;
+      font-weight: 300;
+      font-size: 62px;
+      text-transform: uppercase;
+      letter-spacing: 10px;
+      color: white;
+    }
+    .stat h1 .sariqi {
+      color: #c9a54d;
+      margin-right: 8px;
+      font-weight: 400;
+    }
+
+    .fotiri {
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-start;
+      gap: 50px;
+      flex-wrap: wrap;
+    }
+
+    .chapi {
+      flex: 0 0 260px;
+    }
+
+    .kantaktla {
+      display: flex;
+      flex-direction: column;
+      gap: 18px;
+      font-size: 14px;
+    }
+
+    .contact-item {
+      font-family: Open Sans Condensed;
+font-weight: 500;
+font-size: 14px;
+line-height: 100%;
+letter-spacing: 5%;
+text-transform: uppercase;
+color: white;
+
+    }
+
+    .kicraytirish {
+      font-weight: 500;
+      font-size: 14px;
+    }
+
+    /* === Forma === */
+    .ongi {
+      flex: 1;
+      min-width: 290px;
+    }
+
+    .forr {
+      display: grid;
+      grid-template-columns: 1fr 1fr 360px;
+      gap: 14px 18px;
+      align-items: start;
+    }
+
+    .inn {
+      width: 100%;
+      padding: 12px 14px;
+      background: var(--input-bg);
+      border: 1px solid var(--input-border);
+      border: 1px solid #525151;
+      color: var(--text);
+      font-size: 14px;
+      outline: none;
+    }
+
+    .inn::placeholder {
+      color: rgba(255, 255, 255, 0.742);
+    }
+
+    .textarea {
+      grid-column: 3 / 4;
+      grid-row: 1 / 3;
+      min-height: 120px;
+      resize: none;
+    }
+
+    .pasi {
+      grid-column: 1 / 3;
+      grid-row: 3 / 4;
+      color: white;
+      font-size: 12px;
+      line-height: 1.45;
+      margin-top: 6px;
+    }
+
+    .jonatish {
+      grid-column: 3 / 4;
+      grid-row: 3 / 4;
+      justify-self: end;
+      align-self: center;
+      background: var(--gold);
+      color: #fff;
+      padding: 12px 38px;
+      border: none;
+      text-transform: uppercase;
+      font-weight: 700;
+      letter-spacing: 2px;
+      cursor: pointer;
+    }
+
+    .jonatish:hover {
+      background: black;
+      color: #D1A954;
+    }
+
+   
+
+   @media (max-width: 768px) {
+  .stat h1 {
+    font-size: 38px;
+    letter-spacing: 5px;
+    line-height: 1.2;
+    padding-top: 60px;
+    margin-bottom: 0px;
+
+  }
+
+  .fotiri{
+    flex-direction: column;
+    align-items: stretch;
+    gap: 32px;
+  }
+
+  .chapi {
+    width: 100%;
+    text-align: center;
+  }
+
+  .kantaktla {
+    align-items: center;
+  }
+
+  .ongi {
+    width: 100%;
+  }
+
+  .forr {
+    display: flex;
+    flex-direction: column;
+    gap: 14px;
+  }
+
+  .textarea {
+    min-height: 140px;
+    resize: none;
+  }
+
+  .pasi {
+    text-align: center;
+    font-size: 12px;
+    line-height: 1.5;
+    margin-top: 4px;
+  }
+
+  .jonatish {
+    align-self: center;
+    width: 220px;
+    padding: 14px 38px;
+    font-size: 14px;
+  }
+
 }
